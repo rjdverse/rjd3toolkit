@@ -41,5 +41,5 @@ z <-density_inverse_gaussian(shape = 1, scale = 2, x = 0.1* 0:30)
 # with shape 1 and scale 2
 z<-random_inverse_gaussian(shape = 1, scale = 2, n = 5)
 z
-#> [1] 0.3058846 1.7692471 1.3412085 0.8716283 1.6096465
+#> [1] 0.4533684 1.1131643 0.4990886 0.8266164 1.9523775
 ```
