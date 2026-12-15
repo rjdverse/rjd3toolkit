@@ -1,7 +1,7 @@
 Type: Package
 Package: rjd3toolkit
 Title: Utility Functions Around 'JDemetra+ 3.0'
-Version: 3.9.1
+Version: 3.10.0
 Authors@R: c(
     person("Jean", "Palate", , "palatejean@gmail.com", role = "aut"),
     person("Alain", "Quartier-la-Tente", , "alain.quartier@yahoo.fr", role = "aut",
@@ -29,7 +29,7 @@ Imports:
     graphics,
     methods,
     rJava (>= 1.0-6),
-    rjd3jars (>= 0.0.6),
+    rjd3jars (>= 0.0.7),
     RProtoBuf (>= 0.4.25),
     stats,
     utils
