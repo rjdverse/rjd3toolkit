@@ -71,18 +71,18 @@ kurtosis(x)
 
 x <- random_t(2, 100) # alternative
 bowmanshenton(x)
-#> Value: 584.3773 
+#> Value: 255.7471 
 #> P-Value: 0.0000 
 doornikhansen(x)
-#> Value: 39.45763 
+#> Value: 84.21381 
 #> P-Value: 0.0000 
 jarquebera(x)
-#> Value: 647.1418 
+#> Value: 286.5418 
 #> P-Value: 0.0000 
 skewness(x)
-#> Value: 2.090584 
-#> P-Value: 0.0000 
+#> Value: -0.7207536 
+#> P-Value: 0.0033 
 kurtosis(x)
-#> Value: 14.08009 
+#> Value: 10.70074 
 #> P-Value: 0.0000 
 ```

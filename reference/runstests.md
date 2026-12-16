@@ -45,11 +45,11 @@ for details).
 x <- random_t(5, 1000)
 # random values
 testofruns(x)
-#> Value: 0.07862842 
-#> P-Value: 0.9373 
+#> Value: -2.374571 
+#> P-Value: 0.0176 
 testofupdownruns(x)
-#> Value: -0.8507714 
-#> P-Value: 0.3949 
+#> Value: -0.9258394 
+#> P-Value: 0.3545 
 # non-random values
 testofruns(ABS$X0.2.09.10.M)
 #> Value: -14.05884 

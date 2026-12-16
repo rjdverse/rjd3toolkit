@@ -42,6 +42,6 @@ seasonality_kruskalwallis(s)
 #> Value: 333.9183 
 #> P-Value: 0.0000 
 seasonality_kruskalwallis(random_t(2, 1000), 7)
-#> Value: 19.51129 
-#> P-Value: 0.0034 
+#> Value: 3.428648 
+#> P-Value: 0.7534 
 ```

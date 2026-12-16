@@ -97,43 +97,43 @@ seasonality_combined(random_t(2, 1000), 7)
 #> [1] "NONE"
 #> 
 #> $kruskalwallis
-#> Value: 8.620021 
-#> P-Value: 0.1961 
+#> Value: 3.336837 
+#> P-Value: 0.7655 
 #> 
 #> $stable
 #> $stable$SSM
-#> [1] 16.05167
+#> [1] 37.47975
 #> 
 #> $stable$dfM
 #> [1] 6
 #> 
 #> $stable$SSR
-#> [1] 5878.374
+#> [1] 7818.886
 #> 
 #> $stable$dfR
 #> [1] 993
 #> 
 #> $stable$test
-#> Value: 0.4519195 
-#> P-Value: 0.8439 
+#> Value: 0.7933226 
+#> P-Value: 0.5752 
 #> 
 #> 
 #> $evolutive
 #> $evolutive$SSM
-#> [1] 688.0714
+#> [1] 1028.457
 #> 
 #> $evolutive$dfM
 #> [1] 141
 #> 
 #> $evolutive$SSR
-#> [1] 3405.13
+#> [1] 4589.471
 #> 
 #> $evolutive$dfR
 #> [1] 846
 #> 
 #> $evolutive$test
-#> Value: 1.212414 
-#> P-Value: 0.0592 
+#> Value: 1.344543 
+#> P-Value: 0.0079 
 #> 
 #> 
 ```
